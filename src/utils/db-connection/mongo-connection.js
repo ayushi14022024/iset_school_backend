@@ -1,0 +1,33 @@
+'use strict';
+const mongoose = require('mongoose');
+const config = require('../../config/environment');
+const log = require('../../helpers/logger').getAppLevelInstance();
+mongoose.Promise = global.Promise;
+
+/** UTILITY METHOD FOR HANDLING SERVER DATABASE CONNECTION **/
+module.exports = (databaseUrl) => {
+    try {
+        let options = { };
+		let mongoUrl = databaseUrl || config.DATA_BASE_URL;
+		
+		mongoose.connect(mongoUrl,options);                                     // Handling Mongoose Connect function
+        mongoose.connection.on('connecting', function () {                      /** Adding Mongoose Event Listeners */
+            log.info('trying to establish a connection with the database');
+        });
+
+        mongoose.connection.on('connected', function () {
+            log.info('Database connection established successfully');
+        });
+
+        mongoose.connection.on('error', function (err) {
+            log.error('Database connection failed with error::', err);
+        });
+
+        mongoose.connection.on('disconnected', function () {
+            log.info('Database connection closed...');
+        });
+    } catch (error) {
+        log.error('failed to establish connection with database::', error);
+        return Promise.reject(error);
+    }
+};

@@ -1,0 +1,427 @@
+
+@media (max-width: 991px){
+	
+	.main-menu__logo img {
+    width: 95px;
+	}
+	
+	.main-container 
+	{ padding-top: 0px; }
+	
+	.custom-video-section {
+    height: 348px;
+	}
+	
+	.box-item .number {
+    font-size: 80px;
+	    line-height: 80px;
+
+	}
+	.box-container {
+    padding-top: 70px;
+    padding-bottom: 0px;
+}
+
+	h1.title.h2 {
+        font-size: 42px;
+        margin-bottom: 90px;
+}
+
+li.dropdown a i {
+    display: none;
+}
+
+li.dropdown a button i {
+    display: block;
+}
+	
+.feature-three {
+    position: relative;
+    padding: 74px 0 74px;
+}	
+	
+.Custom-divs {
+       padding: 7px 14px 7px 14px;
+    top: 60px;
+    left: 24px;
+}	
+.insta span i {
+    font-size: 20px;
+}	
+.insta h5 {
+    font-size: 16px;
+    line-height: 20px;
+}	
+.insta h6 {
+    font-size: 15px;
+    line-height: 20px;
+}
+	
+.Custom-divs.three {
+    top: 134px;
+    left: 130px;
+}
+
+.Custom-divs.two {
+    top: 196px;
+    left: 33px;
+}
+.button-type-2.style-2 {
+    height: 50px;
+    line-height: 50px;
+    padding: 0px 25px;
+    font-size: 13px;
+}
+.box-type-2 .number {
+    left: 0px;
+	    letter-spacing: 1px;
+}
+.box-title.lg.Right {
+    font-size: 40px;
+    text-align: center;
+    line-height: 42px;
+    letter-spacing: 5px;
+    padding-bottom: 0px;
+    margin-left: 0;
+	    margin-bottom: 60px;
+}
+
+.feature-three__title-box img {
+    height: 30px;
+}
+
+.link.mt-5 {
+    margin-left: 15px;
+    text-align: left;
+}
+
+.box-type-4 .text-block, .box-type-5 .box-text, .price-sm-wrapp .column-50 {
+    padding: 0px 15px 0px 15px;
+}
+
+.box-title.lg {
+    margin-left: 15px;
+}
+.blog-one__title {
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 26px;
+}
+h6.blog-one__title {
+    font-size: 16px;
+}
+
+.blog-one__single-3 {
+    margin-top: 50px;
+}
+
+.blog-one__single-2 {
+    margin-top: 50px;
+}
+
+.blog-one__btn-box>a>span {
+    font-size: 18px;
+}
+
+.box-type-2, .box-type-4, .box-type-3, .box-type-6 {
+    margin-bottom: 30px;
+}
+.cta-one {
+    padding: 18px 0 60px;
+}
+
+.cta-one__inner-content {
+    padding: 22px 20px 44px;
+}
+
+.cta-one__title {
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 27px;
+}
+.cta-one__arrow {
+    bottom: -34px;
+}
+
+.cta-one__arrow a {
+    width: 70px;
+    height: 70px;
+    font-size: 25px;
+}
+
+.main-footer__social a {
+    margin: 3px 7px 3px 0;
+}
+.main-footer__social a {
+    width: 30px;
+    height: 30px;
+    line-height: 30px;
+    font-size: 13px;
+}
+.main-footer__top {
+    margin-bottom: 0px;
+}
+.main-footer__navmenu p {
+    font-size: 15px;
+    line-height: 22px;
+}
+.main-footer__navmenu {
+    margin-top: 24px;
+}
+.main-footer__navmenu ul li {
+    font-size: 15px;
+    line-height: 30px;
+}
+
+.main-footer__email-input-box input[type="email"] {
+    width: 100%;
+    height: 52px;
+}
+
+.main-footer__newsletter .nisoz-btn {
+    padding: 12px 24px 12px;
+    border: 1px solid #f9f5f4;
+	 height: 52px;
+	     font-size: 15px;
+}
+
+.box-text p {
+    font-size: 16px;
+    line-height: 26px;
+    font-family: 'Space Grotesk', sans-serif;
+}
+
+.text-block.client-section .box-title.md {
+    font-size: 30px;
+    line-height: 40px;
+    letter-spacing: 10px;
+}
+.box-type-4 .sm-box-wrap {
+    padding-top: 15px;
+}
+.team-details__social a {
+    width: 34px;
+    height: 34px;
+    font-size: 16px;
+    line-height: 35px;
+}
+section.epk {
+    padding: 40px 0;
+	margin-top: 140px;
+}
+
+
+.d-grid {
+    grid-template-columns: 100%;
+}
+
+.box-type-4 .text-block, .box-type-5 .box-text, .price-sm-wrapp .column-50 {
+    padding: 0px 15px 0px 15px !important;
+	    width: 100%;
+}	
+.Contact-image.Consultation {
+    
+    display: none;
+}	
+
+.width-800 {
+    width: 100%;
+}
+ul.nav.nav-pills {
+    margin-bottom: 24px;
+	    width: 100%;
+}
+
+section.gallery-page.chng .container {
+    padding: 0;
+}
+
+.col-5.main.d-flex.justify-content-between.width-100 {
+    display: block !important;
+	    padding: 0;
+}
+
+.form-group label {
+    font-size: 17px;
+}
+
+.form-group.p-information span {
+    font-size: 16px;
+}
+
+.signin-form-page.profile-page {
+    padding: 25px 16px;
+}
+.contact-form-box {
+    padding: 30px 16px;
+}
+.box-title.md {
+    font-size: 34px !important;
+    line-height: 48px;
+    letter-spacing: 8px;
+}
+.testimonial-one__single {
+    padding: 32px 28px 18px;
+}
+.testimonial-one__left {
+    margin-bottom: 52px;
+}
+
+.testimonial-one__single {
+    margin: 0 auto;
+    padding: 32px 28px 18px;
+    width: 292px !important;
+}
+
+.login-page__checked-box label {
+    font-size: 13px;
+}
+
+.login-page__form-forgot-password a {
+    font-size: 13px;
+}
+.login-page__form-forgot-password {
+    margin-left: 0px;
+}
+
+section.gallery-page.chng .container {
+    width: 100%;
+}
+.section-title__tagline {
+    font-size: 12px;
+    line-height: 17px;
+    letter-spacing: 1px;
+}
+.calendar-wrap {
+    overflow-x: scroll;
+	    display: block;
+}
+.contact-info {
+    padding: 30px 30px;
+}
+.contact-info .phone-number {
+    font-size: 22px;
+}
+.active-dark-mode p {
+    margin-bottom: 20px;
+}
+
+.breadcrum-area {
+    padding: 140px 0 45px;
+}
+
+.swiper-container-free-mode>.swiper-wrapper {
+    display: none;
+}
+
+.gallery-page__carousel.nisoz-owl__dots.nisoz-owl__carousel.owl-theme.owl-carousel.owl-loaded.owl-drag .owl-stage-outer {
+    width: 660px !important;
+}
+
+.blog-details__comment__image {
+    width: 120px;
+    height: 120px;
+}
+.blog-one__meta {
+   
+  flex-wrap: unset;
+    font-size: 13px;
+}
+
+
+.feature-three .team-position {
+    color: #000000 !important;
+    padding-left: 10px;
+}
+.feature-three h2.box-title.lg.Small {
+    font-size: 36px;
+    line-height: 44px;
+    letter-spacing: 6px;
+    margin-left: 10px;
+}
+
+.feature-three .box-type-5.Small .text-block-team {
+    margin-top: 55px;
+    width: 98%;
+	padding-left:0;
+}
+.feature-three .box-type-5.Small .image {
+    margin-left: 0px;
+    width: 100%;
+    height: 470px;
+	margin-top:16px
+}
+.feature-three .box-item.Left-padding {
+    padding-left: 0px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+	
+	
+	
+}
+
+
+
+@media (min-width: 992px) and (max-width: 1200px){
+.main-menu .main-menu__list > li > a, .stricky-header .main-menu__list > li > a {
+    font-size: 12px;
+}
+
+.custom-video-section:after {
+    top: 71px;
+}
+
+
+.custom-video-section {
+   
+    height: 762px;
+}
+
+
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
